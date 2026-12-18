@@ -1,0 +1,33 @@
+name: Preparar perfis Forge
+on:
+  workflow_dispatch:
+    inputs:
+      builds:
+        description: Builds Windows Legacy separadas por espaço (vazio usa a mais recente)
+        type: string
+        required: false
+permissions:
+  contents: read
+jobs:
+  profiles:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install py7zr==1.1.3
+      - run: python -m unittest test_profiles
+      - name: Conferir os artefatos oficiais da Cfx
+        env:
+          BUILDS: ${{ inputs.builds }}
+        run: |
+          python -c "import os,forge_profiles as f; f.generate(f.fetch(os.environ['BUILDS'].split()))"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: catalogo-para-revisao
+          path: build-forge/profiles.json
+          if-no-files-found: error

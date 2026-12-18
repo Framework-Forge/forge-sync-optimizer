@@ -1,3 +1,30 @@
+# Forge Sync Optimizer
+
+O Forge Hub 1.1.26 ou superior consulta o arquivo `profiles.json` na branch `main` de Framework-Forge/forge-sync-optimizer. O catálogo identifica DLLs Windows Legacy por SHA-256. A versão exibida dentro de uma DLL pode ser anterior ao número do artefato que a distribui.
+
+O Hub calcula o perfil escolhido na máquina do administrador e verifica o SHA-256 final. O gerador confere quatro trechos únicos na mesma posição relativa e altera três bytes. Os perfis de 25 e 10 ms mantêm o divisor 4 e a distância original. A redução do intervalo pode aumentar a carga e o tráfego. Teste em jogo antes de usar em produção.
+
+## Preparar outra versão
+
+1. No GitHub Actions, escolha **Preparar perfis Forge** e informe as builds separadas por espaço. Deixe vazio para verificar a última build Windows Legacy.
+2. Baixe o resultado **catalogo-para-revisao**. Se os trechos não forem reconhecidos, revise o código oficial e a nova DLL. Nesse caso, o reconhecimento no Hub também poderá exigir atualização.
+3. Revise as diferenças de `profiles.json`, teste a aplicação e a restauração numa cópia, depois publique o catálogo na raiz da branch main. Preserve as versões anteriores para restauração. A ação não publica mudanças sozinha.
+4. Reabra o Hub. O catálogo remoto complementa o incluído no aplicativo. O servidor precisa estar parado durante a troca.
+
+## Preparação local
+
+Use Python 3.13 e execute na raiz do repositório.
+
+```powershell
+python -m pip install py7zr==1.1.3
+python -m unittest test_profiles
+python forge_profiles.py 38787 38788 38790
+```
+
+A saída fica em `build-forge/`. As DLLs de teste ficam fora do Git. Para uma nova build com estrutura conhecida, publique apenas o catálogo revisado. O projeto C++ abaixo é o original de juliantsu, preservado como referência. O fluxo Forge utiliza o gerador Python e o aplicador do Hub.
+
+---
+
 # FiveM Sync Delay Patcher
 
 This tool references citizenfx/fivem#1521 for context.

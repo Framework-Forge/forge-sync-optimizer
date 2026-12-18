@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 2,
+  "artifacts": [
+    {
+      "artifactBuild": "38435",
+      "builds": [
+        "38435"
+      ],
+      "dllPath": "citizen-server-state-fivesv.dll",
+      "originalSha256": "cb732174575be3f7b0a4cd4d38262af50cb7021db7d30dfd9c6ef1d0accc52f6",
+      "notice": "Perfis experimentais. Teste o tráfego e a carga do servidor.",
+      "profiles": [
+        {
+          "id": "balanced",
+          "syncDelayMs": 25,
+          "sha256": "53b4b9b2d9c35d52d65695aad68e7e5169e2b65365f4e555343188b2addfa32d"
+        },
+        {
+          "id": "responsive",
+          "syncDelayMs": 10,
+          "sha256": "9611ed8ecb27a1eab8d44bb6152912f835991b880ff3c6659f740c81daee362e"
+        }
+      ]
+    },
+    {
+      "artifactBuild": "38731",
+      "builds": [
+        "38731",
+        "38758",
+        "38781"
+      ],
+      "dllPath": "citizen-server-state-fivesv.dll",
+      "originalSha256": "38b71106d687d71ecf846c166a6b66a2f50043d9031306cda53d282cb3202a36",
+      "notice": "Perfis experimentais. Teste o tráfego e a carga do servidor.",
+      "profiles": [
+        {
+          "id": "balanced",
+          "syncDelayMs": 25,
+          "sha256": "490133fc4e53076785a4743b8acf4174346254381ec8ab05cbc7ff654c4fa35a"
+        },
+        {
+          "id": "responsive",
+          "syncDelayMs": 10,
+          "sha256": "40e6cad3c7871199e848277795c0ca519a77666aeaab8e02fb7989e9a87f0926"
+        }
+      ]
+    },
+    {
+      "artifactBuild": "38783",
+      "builds": [
+        "38783"
+      ],
+      "dllPath": "citizen-server-state-fivesv.dll",
+      "originalSha256": "3e42fc49475e5cc75b119f7586774bd157bdc98fde20a6dc2b09f3a9b3118c78",
+      "notice": "Perfis experimentais. Teste o tráfego e a carga do servidor.",
+      "profiles": [
+        {
+          "id": "balanced",
+          "syncDelayMs": 25,
+          "sha256": "be04a945bdf8483aaeffd6c894cf5721ac338d864359341c86abd20a3f59a4e1"
+        },
+        {
+          "id": "responsive",
+          "syncDelayMs": 10,
+          "sha256": "ce58cf844fdf6d4faba119722f5995dadfa01715a74b827db1d632234613d13b"
+        }
+      ]
+    },
+    {
+      "artifactBuild": "38784",
+      "builds": [
+        "38784"
+      ],
+      "dllPath": "citizen-server-state-fivesv.dll",
+      "originalSha256": "bfe931d1e00cab00f7fa34e6f44ea08ef40c2d90aa2706d5397c6d268f3ddf28",
+      "notice": "Perfis experimentais. Teste o tráfego e a carga do servidor.",
+      "profiles": [
+        {
+          "id": "balanced",
+          "syncDelayMs": 25,
+          "sha256": "7d0827d29b6f6a766f30de20fce6abfacab0cdb53adbfdc06c2440be3f29a689"
+        },
+        {
+          "id": "responsive",
+          "syncDelayMs": 10,
+          "sha256": "02f57188665ad9c927e0a61e4494edd23175af221b6d3e028fde3750dd0f91d7"
+        }
+      ]
+    },
+    {
+      "artifactBuild": "38787",
+      "builds": [
+        "38787",
+        "38788",
+        "38790"
+      ],
+      "dllPath": "citizen-server-state-fivesv.dll",
+      "originalSha256": "f38a0f1d38e7b9d61d23942075d359111ad24959d854462e7984d9f84f5daddf",
+      "notice": "Perfis experimentais. Teste o tráfego e a carga do servidor.",
+      "profiles": [
+        {
+          "id": "balanced",
+          "syncDelayMs": 25,
+          "sha256": "c6178e52135a2548364f66c4c16ffb77720c8b3c8a853e716ed5276f208ce78e"
+        },
+        {
+          "id": "responsive",
+          "syncDelayMs": 10,
+          "sha256": "51cae972b8324e17e919f3a97b130af69ecff6ae89ea1bfecb80fe895dcf69a7"
+        }
+      ]
+    }
+  ]
+}
